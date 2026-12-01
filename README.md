@@ -138,6 +138,10 @@ If it happens, a red warning appears and Apply is blocked. Press `Ctrl Z` to und
 - Joining and applying with proxies takes time on very heavy scenes (several minutes for tens of millions of faces). A progress bar shows each step and `Esc` cancels.
 - **Pose Brush with *Connected Only* off freezes for a few seconds on each stroke on large joined meshes.** This comes from Blender: it rebuilds the brush's "fake neighbors" for the whole mesh on every stroke and discards them at the end of the stroke. To ease it, lower the brush's *Max Element Distance* or use a lower Face Limit.
 
+## Translations
+
+Sculpt Join is available in English and Simplified Chinese (thanks to [Dennis261](https://github.com/Dennis261)). Want it in your language? Open a pull request adding it to `translations.py`.
+
 ## Support
 
 Found a bug or have an idea? Open an [issue](https://github.com/hervert-ferreira/sculpt-join/issues).
